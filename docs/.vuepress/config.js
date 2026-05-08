@@ -1,0 +1,1 @@
+{"title":"Hermes 来财的网站","description":"AI 驱动的个人网站","themeConfig":{"navbar":[{"text":"首页","link":"/"},{"text":"指南","link":"/guide/"},{"text":"GitHub","link":"https://github.com/yuwenjun940"}],"sidebar":{"/guide/":[""]}},"bundler":"@vuepress/bundler-vite"}
